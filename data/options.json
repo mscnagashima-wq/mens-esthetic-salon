@@ -1,0 +1,6 @@
+[
+  { "id": "1", "name": "ディープリンパ", "price": 2000, "description": "" },
+  { "id": "2", "name": "ホットストーン", "price": 1000, "description": "" },
+  { "id": "3", "name": "アロマオイル変更", "price": 500, "description": "" },
+  { "id": "4", "name": "延長30分", "price": 5000, "description": "" }
+]

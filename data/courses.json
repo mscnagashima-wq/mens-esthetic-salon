@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "name": "60分コース",
+    "duration": 60,
+    "price": 10000,
+    "description": ""
+  },
+  {
+    "id": "2",
+    "name": "90分コース",
+    "duration": 90,
+    "price": 15000,
+    "description": "人気No.1"
+  },
+  {
+    "id": "3",
+    "name": "120分コース",
+    "duration": 120,
+    "price": 20000,
+    "description": "じっくり癒されたい方に"
+  },
+  {
+    "id": "4",
+    "name": "150分コース",
+    "duration": 150,
+    "price": 25000,
+    "description": ""
+  },
+  {
+    "id": "5",
+    "name": "180分コース",
+    "duration": 180,
+    "price": 30000,
+    "description": "最高の癒しを"
+  },
+  {
+    "name": "臀部ケア",
+    "duration": 60,
+    "price": 10000,
+    "description": "",
+    "id": "1774444271869"
+  }
+]
